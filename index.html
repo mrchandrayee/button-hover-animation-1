@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d16">
+  <title>Button Hover Animation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <h1>Button Hover Animation</h1>
+    <section class="examples" aria-label="Button hover animation examples">
+      <article class="example">
+        <header><h2>Glow Effect</h2><p>Soft glowing button</p></header>
+        <div class="stage"><button class="btn btn1" type="button">HOVER ME</button></div>
+        <pre><code>.btn1:hover {
+  box-shadow:
+    0 0 10px #2563eb,
+    0 0 30px #2563eb,
+    0 0 60px #2563eb;
+  transform: translateY(-4px);
+}</code></pre>
+      </article>
+      <article class="example">
+        <header><h2>Fill Left</h2><p>Background fills from left</p></header>
+        <div class="stage"><button class="btn btn2" type="button">HOVER</button></div>
+        <pre><code>.btn2::before {
+  width: 0;
+  background: #00e5ff;
+  transition: .4s;
+}
+.btn2:hover::before { width: 100%; }</code></pre>
+      </article>
+      <article class="example">
+        <header><h2>Fill Right</h2><p>Background fills from right</p></header>
+        <div class="stage"><button class="btn btn3" type="button">HOVER</button></div>
+        <pre><code>.btn3::before {
+  right: 0;
+  width: 0;
+  background: #f43f5e;
+}
+.btn3:hover::before { width: 100%; }</code></pre>
+      </article>
+      <article class="example">
+        <header><h2>Center Fill</h2><p>Radial fill expands from center</p></header>
+        <div class="stage"><button class="btn btn4" type="button">HOVER</button></div>
+        <pre><code>.btn4:hover::before {
+  width: 300px;
+  height: 300px;
+}</code></pre>
+      </article>
+      <article class="example">
+        <header><h2>Shine Sweep</h2><p>Light sweep animation</p></header>
+        <div class="stage"><button class="btn btn5" type="button">SHINE</button></div>
+        <pre><code>.btn5:hover::after {
+  left: 130%;
+}</code></pre>
+      </article>
+      <article class="example">
+        <header><h2>3D Press</h2><p>Physical button effect</p></header>
+        <div class="stage"><button class="btn btn6" type="button">PRESS</button></div>
+        <pre><code>.btn6:hover {
+  transform: translateY(5px);
+  box-shadow: 0 2px 0 #9a3412;
+}</code></pre>
+      </article>
+      <article class="example">
+        <header><h2>Border Glow</h2><p>Animated glowing border</p></header>
+        <div class="stage"><button class="btn btn7" type="button">GLOW</button></div>
+        <pre><code>.btn7:hover {
+  border-color: #22d3ee;
+  box-shadow:
+    inset 0 0 15px #22d3ee,
+    0 0 20px #22d3ee;
+}</code></pre>
+      </article>
+      <article class="example">
+        <header><h2>Ripple</h2><p>Expanding ripple circle</p></header>
+        <div class="stage"><button class="btn btn8" type="button">RIPPLE</button></div>
+        <pre><code>.btn8:hover::after {
+  transform:
+    translate(-50%, -50%) scale(20);
+}</code></pre>
+      </article>
+      <article class="example">
+        <header><h2>Text Slide</h2><p>Text replacement animation</p></header>
+        <div class="stage"><button class="btn btn9" type="button"><span>HOVER</span></button></div>
+        <pre><code>.btn9:hover span {
+  transform: translateY(-40px);
+}
+.btn9:hover::after {
+  transform: translateY(-18px);
+}</code></pre>
+      </article>
+      <article class="example">
+        <header><h2>Neon</h2><p>Cyberpunk neon effect</p></header>
+        <div class="stage"><button class="btn btn10" type="button">NEON!</button></div>
+        <pre><code>.btn10:hover {
+  color: #000;
+  background: #00ffcc;
+  box-shadow:
+    0 0 10px #00ffcc,
+    0 0 30px #00ffcc,
+    0 0 70px #00ffcc;
+}</code></pre>
+      </article>
+      <article class="example">
+        <header><h2>Gradient</h2><p>Animated gradient</p></header>
+        <div class="stage"><button class="btn btn11" type="button">GRADIENT</button></div>
+        <pre><code>.btn11:hover {
+  background-position: 100%;
+  transform: scale(1.08);
+}</code></pre>
+      </article>
+      <article class="example">
+        <header><h2>Rotate</h2><p>Rotation hover effect</p></header>
+        <div class="stage"><button class="btn btn12" type="button">ROTATE</button></div>
+        <pre><code>.btn12:hover {
+  transform:
+    rotate(-5deg)
+    scale(1.08);
+}</code></pre>
+      </article>
+      <article class="example">
+        <header><h2>Magnetic Lift</h2><p>Floating button effect</p></header>
+        <div class="stage"><button class="btn btn13" type="button">LIFT</button></div>
+        <pre><code>.btn13:hover {
+  transform:
+    translateY(-8px)
+    scale(1.08);
+}</code></pre>
+      </article>
+      <article class="example">
+        <header><h2>Underline</h2><p>Minimal hover animation</p></header>
+        <div class="stage"><button class="btn btn14" type="button">UNDERLINE</button></div>
+        <pre><code>.btn14:hover::after {
+  width: 100%;
+}</code></pre>
+      </article>
+      <article class="example">
+        <header><h2>Corner Fill</h2><p>Fill grows from a corner</p></header>
+        <div class="stage"><button class="btn btn15" type="button">CORNER</button></div>
+        <pre><code>.btn15:hover::before {
+  width: 100%;
+  height: 100%;
+}</code></pre>
+      </article>
+      <article class="example">
+        <header><h2>Double Border</h2><p>Expanding border</p></header>
+        <div class="stage"><button class="btn btn16" type="button">DOUBLE</button></div>
+        <pre><code>.btn16:hover::before {
+  inset: -7px;
+}</code></pre>
+      </article>
+      <article class="example">
+        <header><h2>Liquid Fill</h2><p>Liquid-style animation</p></header>
+        <div class="stage"><button class="btn btn17" type="button">LIQUID</button></div>
+        <pre><code>.btn17:hover::before {
+  top: -50%;
+}</code></pre>
+      </article>
+      <article class="example">
+        <header><h2>Pulse</h2><p>Continuous pulse animation</p></header>
+        <div class="stage"><button class="btn btn18" type="button">PULSE</button></div>
+        <pre><code>.btn18:hover {
+  animation: pulse .8s infinite;
+}</code></pre>
+      </article>
+      <article class="example">
+        <header><h2>Skew</h2><p>Skew effect</p></header>
+        <div class="stage"><button class="btn btn19" type="button">SKEW</button></div>
+        <pre><code>.btn19:hover {
+  transform: skew(-12deg);
+}</code></pre>
+      </article>
+      <article class="example">
+        <header><h2>Electric Border</h2><p>High-energy glowing effect</p></header>
+        <div class="stage"><button class="btn btn20" type="button">ELECTRIC!</button></div>
+        <pre><code>@keyframes electric {
+  from {
+    box-shadow: 0 0 5px #60a5fa;
+  }
+  to {
+    box-shadow:
+      0 0 10px #60a5fa,
+      0 0 30px #60a5fa,
+      0 0 50px #2563eb;
+  }
+}</code></pre>
+      </article>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
